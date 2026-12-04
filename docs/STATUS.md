@@ -4981,6 +4981,13 @@ advisories: `aiohttp`, `certifi`, `filelock`, `nltk` and `setuptools` were moved
 real environment: torch sees the GPU, Demucs, WhisperX and librosa import, the models load, and the sidecar and lyrics
 tests pass.
 
+**A week after going public (2026-12-04):** 16 downloads of the Windows installer, 2 of the DMG, 9 stars, 2 forks, 51
+visitors, nearly all from Reddit; no issue or pull request from a person. Dependabot named `semver` (in the lyrics lock,
+so installed on people's machines), `cross-spawn`, `tar` and `minimatch` (all under electron-builder, build only).
+`semver` 3.1.0 → 3.2.0 by `--upgrade-package`, installed and checked as in the entry above; `cross-spawn` by merging
+Dependabot's pull request. `tar` and `minimatch` have no fix that electron-builder 26 accepts: both are recorded on
+GitHub as tolerable, since the build extracts and globs only what this repository and its pinned tools provide.
+
 ## 5. Measured results
 
 The full report is `docs/validation/p0-full-report.md`; the summary table is in PROJECT.md §4. Key points:

@@ -1,6 +1,6 @@
 ## Pulseforge for Mac (Apple Silicon) — preview
 
-The Mac build of Pulseforge 1.2.2, for Macs with an M-series chip (M1 or newer) on **macOS 14 or newer**. It is a
+The Mac build of Pulseforge 1.2.3, for Macs with an M-series chip (M1 or newer) on **macOS 14 or newer**. It is a
 preview: it is built and checked on GitHub's Apple Silicon machines, including the packaged app itself with a real
 export, but it has not yet been used by a person on a real Mac. The Windows release is still the main one.
 
