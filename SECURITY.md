@@ -9,7 +9,7 @@ that says only that you have a security report, and no details.
 Say what you did, what happened and which version you used. You will get an answer, and a fix is released as a new
 version; the release notes say what it was once people have had time to update.
 
-Only the newest release is fixed. Older releases are withdrawn rather than patched.
+Only the newest release is fixed. Older releases are not patched: update to the newest.
 
 ## What Pulseforge does and does not do
 
