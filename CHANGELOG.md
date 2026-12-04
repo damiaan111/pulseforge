@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.3
+
+- **Security:** `semver`, one of the pinned Python packages installed with lyrics, had a published advisory and is
+  updated. **Settings → Setup & repair → Repair lyrics** brings an existing install up to date.
+- The build tools' `cross-spawn` is updated for an advisory of its own; it is not part of the app.
+
 ## 1.2.2
 
 - **Security:** five of the pinned Python packages behind stems and lyrics had published advisories (aiohttp, certifi,
